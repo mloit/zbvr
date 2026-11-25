@@ -54,7 +54,7 @@ In terms of the 3D printed parts, for the PCB version you want to print the "She
 
 #### Radio Back Plate
 
-Depending on which verion of the PCB you are plannning to build/use the back plate changes. The "Standard" version is powered by USB, while the "Full" version used with the battery option requires an external DC power supply. (The full version can be used without the battery, but still requires the external DC supply) The Full version is not compatable with being powered over USB, as such 2 versions of the back plate have been designed. One with the USB opening for the "Standard" buikd, and one with a hole for the external DC suppply for the "Full" version. Please be sure to print the correct version of the back plate for the version of the PCB you are going to assemble. 
+Depending on which verion of the PCB you are plannning to build/use the back plate changes. The "Standard" version is powered by USB, while the "Full" version used with the battery option requires an external DC power supply. (The full version can be used without the battery, but still requires the external DC supply) The Full version is not compatable with being powered over USB, as such 2 versions of the back plate have been designed. One with the USB opening for the "Standard" build, and one with a hole for the external DC suppply for the "Full" version. Please be sure to print the correct version of the back plate for the version of the PCB you are going to assemble. 
 
 - Standard PCB Build: "Back Plate for PCB Version"
 - Full PCB Build: "Back Plate for PCB Battery Version"
@@ -63,12 +63,12 @@ Depending on which verion of the PCB you are plannning to build/use the back pla
 
 Note that the "Big Speaker Option" profile I have here currently does not have mounts for the battery module. I will be updating this soon to add the mounting points. If building now, I recommend using Hook and Loop (Velcro) adhesive fastener strips to attach he battery module to the back of the speaker shell. All versions of the PCB here support the big speaker, so no changes are required on the PCB itself.
 
-Note the BOM's for the battery do NOT include teh external DC supplpy, as it will depend on your region. The requrements are 10W or more power, 9-12V. 5.5mm barrel with 2.1mm pin, centre positive.
+Note the BOM's for the battery do NOT include the external DC supplpy, as it will depend on your region. The requrements are 10W or more power, 9-12V. 5.5mm barrel with 2.1mm pin, centre positive.
 
 - Example for North America: [GlobTek WR9HD1333CCP-F(R6B)][dk-psu-us] (Digikey)
 
 ### Before you purchase components
-The board is designed to support either the amplifier module from DigiKey, or the amplifier module originally demonstrated by Zion in his video, from Amazon. If you have already purchased components from Amazon, you can omit getting them from the list provided above. Note that if you are going with the Amazon Amplifier this affcts a few lines in the list. With the exception of the items mentioned earlier, this list here effectively replaces teh BOM currently on Zion's site.
+The board is designed to support either the amplifier module from DigiKey, or the amplifier module originally demonstrated by Zion in his video, from Amazon. If you have already purchased components from Amazon, you can omit getting them from the list provided above. Note that if you are going with the Amazon Amplifier this affcts a few lines in the list. With the exception of the items mentioned earlier, this list here effectively replaces the BOM currently on Zion's site.
 
 #### If you have already purchased, or plan to use the amplifier module from Amazon
 
@@ -96,13 +96,13 @@ If building the standard version fo the PCB, as featuerd in Zion's original vide
 
 ##### Full Build (External Powered or Battery Powered)
 
-If you want your radio to be powered by an external DC supply, or be powered by the battery module use this BOM if building a new board. If upgrading an existing board, use the upgrade BOM below. Note that if planning to use the battery module, you need to also get the items in the "Battery Only" BOM below. Note while I have not amde an alternalte BOM for this version, you can make teh same changes as noted above if using the amplifier from Amazon.
+If you want your radio to be powered by an external DC supply, or be powered by the battery module use this BOM if building a new board. If upgrading an existing board, use the upgrade BOM below. Note that if planning to use the battery module, you need to also get the items in the "Battery Only" BOM below. Note while I have not made an alternalte BOM for this version, you can make the same changes as noted above if using the amplifier from Amazon.
 
 - [Full PCB Components][dk-pcb-full] (DigiKey)
 - [Amplifier Module][amp] (Amazon) -- Optional/Alternate
 - [RP2040-Zero][rp] (Amazon)
 
-**Note:** the BOM does NOT include teh external DC supplpy, as it will depend on your region. The requrements are 10W or more power, 9-12V. 5.5mm barrel with 2.1mm pin, centre positive.
+**Note:** the BOM does NOT include the external DC supplpy, as it will depend on your region. The requrements are 10W or more power, 9-12V. 5.5mm barrel with 2.1mm pin, centre positive.
 
 - Example for North America: [GlobTek WR9HD1333CCP-F(R6B)][dk-psu-us] (Digikey)
 
@@ -116,14 +116,14 @@ This BOM contains only the components required to upgrade your PCB from the stan
 - [Battery Charger Module][chg] (Amazon)
 - [Battery Protection Module][prot] (Amazon)
 
-**Note:** the BOM does NOT include teh external DC supplpy, as it will depend on your region. The requrements are 10W or more power, 9-12V. 5.5mm barrel with 2.1mm pin, centre positive.
+**Note:** the BOM does NOT include the external DC supplpy, as it will depend on your region. The requrements are 10W or more power, 9-12V. 5.5mm barrel with 2.1mm pin, centre positive.
 
 - Example for North America: [GlobTek WR9HD1333CCP-F(R6B)][dk-psu-us] (Digikey)
 
 
 ##### Battery Only
 
-This BOM contains just the DigiKey parts requred for the Battery Module and teh wiring to connect it to the main board. If upgrading follow the Upgrade BOM above instead. If building for the battery from the start, use the "Full Build" Bom above, and add the items in this BOM to your order as well. Note if building more than one battery board, I recommend not purchasing the "PC4" battery holder on the Digikey BOM and instead ordering them on Amazon.
+This BOM contains just the DigiKey parts requred for the Battery Module and the wiring to connect it to the main board. If upgrading follow the Upgrade BOM above instead. If building for the battery from the start, use the "Full Build" Bom above, and add the items in this BOM to your order as well. Note if building more than one battery board, I recommend not purchasing the "PC4" battery holder on the Digikey BOM and instead ordering them on Amazon.
 
 - [Battery Module Parts][dk-bat] (DigiKey)
 - [PC4 Battery holder][pc4] (Amazon)
