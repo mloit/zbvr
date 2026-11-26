@@ -56,7 +56,7 @@ Battery PCB (Click Image for PDF)
 
 ## Building your own
 
-The first step to building your own will be to get your hands on a bare PCB. PCB's can currently be ordered from our [Community project at PCBWay][pcbway]. This is currently the preferred route as we do earn a small commission on every board ordered from there to help support the project (anything earned on the PCB's is shared between Zion and myself). Also please note that if you plan to resell the PCB's we ask that you fill out a [license application][zion-lic] on Zion's project site.
+The first step to building your own will be to get your hands on a bare PCB. The main PCB can currently be ordered from our [Community project at PCBWay][pwb-pcbway]. The battery PCB can also be purchased at [PCBWay][bat-pcbway] This is currently the preferred route as we do earn a small commission on every board ordered from there to help support the project (anything earned on the PCB's is shared between Zion and myself). Also please note that if you plan to resell the PCB's we ask that you fill out a [license application][zion-lic] on Zion's project site.
 
 For the components you can use this [list at DigiKey][dk-pcb] as a starting point. The list includes everything except the speakers, RP2040-Zero, and push-button, for the basic configuration of the PCB. Details on a more complete configuration for external power and a battery will be provided in the near future.
 
@@ -148,7 +148,8 @@ This BOM contains just the DigiKey parts requred for the Battery Module and the 
 - [PCB page on Zion's website][zion-build]
 - [Project Discord][discord]
 - [3D Print Files][zion-mw] (MakerWorld)
-- [PCB Boards][pcbway] (PCBWay)
+- [Main PCB Board][pwb-pcbway] (PCBWay)
+- [Battery PCB Board][bat-pcbway] (PCBWay)
 - [Standard PCB Components][dk-pcb] (DigiKey)
 - [Standard PCB Components Alternate][dk-pcb-alt] (DigiKey) -- for when you are using the amplifier from Amazon
 - [Full PCB Components][dk-pcb-full] (DigiKey)
@@ -171,7 +172,8 @@ Want to support my efforts? Feel free to [Buy me a Coffee][support]
 [pwb-back]: ./assets/zbvr-pwb-v1-pcb-bot.png "Bottom/Solder Side of Main PCB"
 [bat-front]: ./assets/zbvr-bat-v1-pcb-top.png "Top/Component Side of Battery PCB"
 [bat-back]: ./assets/zbvr-bat-v1-pcb-bot.png "Bottom/Solder Side of Battery PCB"
-[pcbway]: https://www.pcbway.com/project/shareproject/Simple_lo_fi_offline_MP3_player_for_the_Zion_Brock_vintage_radio_official_PCB_5a9d43d7.html
+[pwb-pcbway]: https://www.pcbway.com/project/shareproject/Simple_lo_fi_offline_MP3_player_for_the_Zion_Brock_vintage_radio_official_PCB_5a9d43d7.html
+[bat-pcbway]: https://www.pcbway.com/project/shareproject/W291539AS2D11_ZBVR_BAT_V1_260316_3b14712a.html
 [dk-pcb]: https://www.digikey.com/en/mylists/list/7UZQIHX73I
 [zion-web]: https://www.zionbrock.com/radio
 [zion-mw]: https://makerworld.com/en/models/2163838-my-vintage-radio-offline-am-style-music-player
