@@ -24,23 +24,33 @@ Want to support my efforts? Feel free to [Buy me a Coffee][support]
 
 
 ## Errata
-A number of boards have been exhibiting a problem when turning on the radio via the potentiometer, the connection to Thonny (or other serial terminal) is lost. This appears to be due to a dip in voltage as a result of the inrush current to charg up the amplifier circuit. To address this I recommend soldering a 100uF electrolytic (Digikey: 1189-2195-ND, or similar) between the 5V and Gnd pins of the GPIO connector (J10) located between the RP-Zero and the DFPlayer
+A number of boards have been exhibiting a problem when turning on the radio via the potentiometer, the connection to Thonny (or other serial terminal) is lost. This appears to be due to a dip in voltage as a result of the inrush current to charg up the amplifier circuit. To address this I recommend soldering a 100uF electrolytic (Digikey: 1189-2195-ND, or similar) between the 5V and Gnd pins of the GPIO connector (J10) located between the RP-Zero and the DFPlayer.
+
+Picture illustrating the capacitor installed in the correct location. (raised so pin locations can be seeen, but should be soldered as close to PCB as possible) Note that teh negative side of the cap (side with the white stripe) goes to `GND` on the PCB, and teh other going to `5V`.<br>
+![alt text][errata]
 
 ---
 ## The PCB
 ![alt text][pcb]
 
-### Schematic 
-(Click Image for PDF)
-[![alt text][sch]](./assets/zbvr-pwb-v1-a-sch.pdf)
+### Schematics 
+Main PCB (Click Image for PDF)
+[![alt text][pwb-sch]](./assets/zbvr-pwb-v1-a-sch.pdf)
 
+Battery PCB (Click Image for PDF)
+[![alt text][bat-sch]](./assets/zbvr-bat-v1-a-sch.pdf)
 
-### Top/Component Side of PCB:
-![alt text][front]
+### Top/Component Side of Main PCB:
+![alt text][pwb-front]
 
-### Bottom/Solder Side of PCB:
-![alt text][back]
+### Bottom/Solder Side of Main PCB:
+![alt text][pwb-back]
 
+### Top Side of Battery PCB:
+![alt text][bat-front]
+
+### Bottom Side of Battery PCB:
+![alt text][bat-back]
 
 ---
 
@@ -154,10 +164,13 @@ Want to support my efforts? Feel free to [Buy me a Coffee][support]
 
 
 [cc-by-nc-sa]: ./assets/by-nc-sa.png "CC-BY-NC-SA"
-[sch]: ./assets/zbvr-pwb-v1-a-sch.png "ZBVR-PWB-V1-A Schematic"
+[pwb-sch]: ./assets/zbvr-pwb-v1-a-sch.png "ZBVR-PWB-V1-A Schematic"
+[bat-sch]: ./assets/zbvr-bat-v1-a-sch.png "ZBVR-BAT-V1-A Schematic"
 [pcb]: ./assets/zbvr-pcb-v1-a-render.png "Rendering of fully populated ZBVR-PCB-V1-A"
-[front]: ./assets/ZBVR-PCB-V1-A-Front-Final.png "Top/Component Side of PCB"
-[back]: ./assets/ZBVR-PCB-V1-A-Back-Final.png "Bottom/Solder Side of PCB"
+[pwb-front]: ./assets/zbvr-pwb-v1-pcb-top.png "Top/Component Side of Main PCB"
+[pwb-back]: ./assets/zbvr-pwb-v1-pcb-bot.png "Bottom/Solder Side of Main PCB"
+[bat-front]: ./assets/zbvr-bat-v1-pcb-top.png "Top/Component Side of Battery PCB"
+[bat-back]: ./assets/zbvr-bat-v1-pcb-bot.png "Bottom/Solder Side of Battery PCB"
 [pcbway]: https://www.pcbway.com/project/shareproject/Simple_lo_fi_offline_MP3_player_for_the_Zion_Brock_vintage_radio_official_PCB_5a9d43d7.html
 [dk-pcb]: https://www.digikey.com/en/mylists/list/7UZQIHX73I
 [zion-web]: https://www.zionbrock.com/radio
@@ -177,4 +190,4 @@ Want to support my efforts? Feel free to [Buy me a Coffee][support]
 [chg]: https://www.amazon.com/Bloepum-Charging-Management-Lithium-Battery/dp/B0FB8K6PVR
 [prot]: https://www.amazon.com/dp/B0DDY32WF4?ref=ppx_yo2ov_dt_b_fed_asin_title
 [support]: https://buymeacoffee.com/canadianavenger
-
+[errata]: ./assets/errata-cap.png "Errata capacitor soldered on PCB"
