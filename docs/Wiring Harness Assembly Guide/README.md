@@ -8,8 +8,8 @@ In this guide we'll assemble the wiring harnesses for front panel/controls of th
 
 ![alt text][diag]
 
-[intro]: ./assets/wiring-photos/parts.jpg "photo of all the wiring parts"
-[diag]: ./assets/assembly-renderings/all-harnesses.png "diagram depicting all the wiring harnesses"
+[intro]: ./assets/parts.jpg "photo of all the wiring parts"
+[diag]: ./assembly-renderings/all-harnesses.png "diagram depicting all the wiring harnesses"
 
 ## Materials
 
@@ -73,12 +73,12 @@ When done you should have 8 total single-ended leads. Set one aside and save for
 ![alt text][wire05]
 
 
-[wire]: ./assets/wiring-photos/00-leads.jpg "photo of all the button wiring parts"
-[wire01]: ./assets/wiring-photos/00-fold.jpg "folded wire lead"
-[wire02]: ./assets/wiring-photos/00-cut.jpg "cut wire lead"
-[wire03]: ./assets/wiring-photos/00-strip.jpg "stripped wire lead"
-[wire04]: ./assets/wiring-photos/00-twist.jpg "wire lead with twisted strands"
-[wire05]: ./assets/wiring-photos/00-done.jpg "completed single ended wire leads"
+[wire]: ./assets/00-leads.jpg "photo of all the button wiring parts"
+[wire01]: ./assets/00-fold.jpg "folded wire lead"
+[wire02]: ./assets/00-cut.jpg "cut wire lead"
+[wire03]: ./assets/00-strip.jpg "stripped wire lead"
+[wire04]: ./assets/00-twist.jpg "wire lead with twisted strands"
+[wire05]: ./assets/00-done.jpg "completed single ended wire leads"
 
 ---
 
@@ -120,16 +120,16 @@ The finished cable should look something like this
 ![alt text][btn-done]
 
 
-[button]: ./assets/wiring-photos/01-button-parts.jpg "photo of all the button wiring parts"
-[button-harness]: ./assets/assembly-renderings/button-harness.png "diagram depicting the button wiring harnesses"
-[btn01]: ./assets/wiring-photos/00-bend.jpg "bent wire lead end"
-[btn02]: ./assets/wiring-photos/01-02.jpg "inserted wire lead"
-[btn03]: ./assets/wiring-photos/01-03.jpg "wire lead folded over"
-[btn05]: ./assets/wiring-photos/01-05.jpg "soldered wire leads"
-[btn07]: ./assets/wiring-photos/01-06.jpg "leads inserted into XHP-2 housing"
-[btn-opt1]: ./assets/wiring-photos/01-07.jpg "heatshrink over tabs"
-[btn-opt2]: ./assets/wiring-photos/01-08.jpg "heatshrink-shrunk"
-[btn-done]: ./assets/wiring-photos/01-done.jpg "completed button harness"
+[button]: ./assets/01-button-parts.jpg "photo of all the button wiring parts"
+[button-harness]: ./assembly-renderings/button-harness.png "diagram depicting the button wiring harnesses"
+[btn01]: ./assets/00-bend.jpg "bent wire lead end"
+[btn02]: ./assets/01-02.jpg "inserted wire lead"
+[btn03]: ./assets/01-03.jpg "wire lead folded over"
+[btn05]: ./assets/01-05.jpg "soldered wire leads"
+[btn07]: ./assets/01-06.jpg "leads inserted into XHP-2 housing"
+[btn-opt1]: ./assets/01-07.jpg "heatshrink over tabs"
+[btn-opt2]: ./assets/01-08.jpg "heatshrink-shrunk"
+[btn-done]: ./assets/01-done.jpg "completed button harness"
 
 ---
 
@@ -159,18 +159,18 @@ Note that for the LED pin 2 of the XHP-3 connector remains unused for a standard
 The finished cable should look something like this
 ![alt text][led-done]
 
-[led]: ./assets/wiring-photos/02-LED-parts.jpg "photo of all the LED wiring parts"
-[led-harness]: ./assets/assembly-renderings/LED-harness.png "diagram depicting the LED wiring harnesses"
-[led01a]: ./assets/wiring-photos/02-01a.jpg "XHP connectors, unmarked"
-[led01b]: ./assets/wiring-photos/02-01b.jpg "XHP connectors marked"
-[led02]: ./assets/wiring-photos/02-02.jpg "XHP-03 pin1 installed"
-[led03]: ./assets/wiring-photos/02-03.jpg "XHP-02 pin1 installed"
-[led04]: ./assets/wiring-photos/02-04.jpg "XHP-03 pin3 installed"
-[led05]: ./assets/wiring-photos/02-05.jpg "XHP-02 pin2 installed"
-[led06a]: ./assets/wiring-photos/02-06a.jpg "bent wire lead end"
-[led06b]: ./assets/wiring-photos/02-06b.jpg "bent wire lead end"
-[led06c]: ./assets/wiring-photos/02-06c.jpg "bent wire lead end"
-[led-done]: ./assets/wiring-photos/02-done.jpg "completed LED wiring harness"
+[led]: ./assets/02-LED-parts.jpg "photo of all the LED wiring parts"
+[led-harness]: ./assembly-renderings/LED-harness.png "diagram depicting the LED wiring harnesses"
+[led01a]: ./assets/02-01a.jpg "XHP connectors, unmarked"
+[led01b]: ./assets/02-01b.jpg "XHP connectors marked"
+[led02]: ./assets/02-02.jpg "XHP-03 pin1 installed"
+[led03]: ./assets/02-03.jpg "XHP-02 pin1 installed"
+[led04]: ./assets/02-04.jpg "XHP-03 pin3 installed"
+[led05]: ./assets/02-05.jpg "XHP-02 pin2 installed"
+[led06a]: ./assets/02-06a.jpg "bent wire lead end"
+[led06b]: ./assets/02-06b.jpg "bent wire lead end"
+[led06c]: ./assets/02-06c.jpg "bent wire lead end"
+[led-done]: ./assets/02-done.jpg "completed LED wiring harness"
 
 ---
 
@@ -217,22 +217,22 @@ The final wiring harness is the potentiometer, and is the most complex. While th
 The finished cable should look something like this
 ![alt text][pot-done]
 
-[pot]: ./assets/wiring-photos/03-potentiometer-parts.jpg "photo of all the potentiometer wiring parts"
-[pot-harness]: ./assets/assembly-renderings/pot-harness.png "diagram depicting the potentiometer wiring harnesses"
-[pot01a]: ./assets/wiring-photos/03-01a.jpg "XHP connector, unmarked"
-[pot01b]: ./assets/wiring-photos/03-01b.jpg "XHP connector, marked"
-[pot02]: ./assets/wiring-photos/00-bend.jpg "bent wire lead end"
-[pot03]: ./assets/wiring-photos/03-03.jpg "potentiometer with lead through a tab"
-[pot04]: ./assets/wiring-photos/03-04.jpg "potentiometer with lead folded back"
-[pot06]: ./assets/wiring-photos/03-06.jpg "potentiometer with leads soldered"
-[pot08]: ./assets/wiring-photos/03-08.jpg "harness with pins 1 & 2 installed in XHP connector"
-[pot09a]: ./assets/wiring-photos/03-09a.jpg "rightmost lead singled out"
-[pot09b]: ./assets/wiring-photos/03-09b.jpg "harness with pin 3 installed in XHP connector"
-[pot10]: ./assets/wiring-photos/03-10.jpg "harness with pin 4 installed in XHP connector"
-[pot11]: ./assets/wiring-photos/03-11.jpg "harness with pin 5 installed in XHP connector"
-[pot-opt1]: ./assets/wiring-photos/03-opt1.jpg "heatshrink slipped over connections"
-[pot-opt2]: ./assets/wiring-photos/03-opt2.jpg "heatshrink after being shrunk"
-[pot-done]: ./assets/wiring-photos/03-done.jpg "completed potentiometer harness"
+[pot]: ./assets/03-potentiometer-parts.jpg "photo of all the potentiometer wiring parts"
+[pot-harness]: ./assembly-renderings/pot-harness.png "diagram depicting the potentiometer wiring harnesses"
+[pot01a]: ./assets/03-01a.jpg "XHP connector, unmarked"
+[pot01b]: ./assets/03-01b.jpg "XHP connector, marked"
+[pot02]: ./assets/00-bend.jpg "bent wire lead end"
+[pot03]: ./assets/03-03.jpg "potentiometer with lead through a tab"
+[pot04]: ./assets/03-04.jpg "potentiometer with lead folded back"
+[pot06]: ./assets/03-06.jpg "potentiometer with leads soldered"
+[pot08]: ./assets/03-08.jpg "harness with pins 1 & 2 installed in XHP connector"
+[pot09a]: ./assets/03-09a.jpg "rightmost lead singled out"
+[pot09b]: ./assets/03-09b.jpg "harness with pin 3 installed in XHP connector"
+[pot10]: ./assets/03-10.jpg "harness with pin 4 installed in XHP connector"
+[pot11]: ./assets/03-11.jpg "harness with pin 5 installed in XHP connector"
+[pot-opt1]: ./assets/03-opt1.jpg "heatshrink slipped over connections"
+[pot-opt2]: ./assets/03-opt2.jpg "heatshrink after being shrunk"
+[pot-done]: ./assets/03-done.jpg "completed potentiometer harness"
 
 ---
 
@@ -242,4 +242,4 @@ Congratulations on making it to the end. You now have all the wiring harnesses y
 
 ![alt text][fin]
 
-[fin]: ./assets/wiring-photos/all-harnesses.jpg "photo of all the completed wiring harnesses"
+[fin]: ./assets/all-harnesses.jpg "photo of all the completed wiring harnesses"

@@ -3,10 +3,10 @@
 ![alt text][begin]
 
 
-So you build the [radio with the PCB][1], but wanted bigger sound from it. This guide is here to help with that. I've designed a new mount and enclosure for a 3.5in car speaker that is fairly inexpensive, and fairly easy to obtain. The solution here isn't perfect, but sounds quite good. The only real downside is that the PCB needs to be mounted on the mount and the potentiometer plugged in before the speaker can be mounted. (you may want to have the LED connected as well beforehand) 
+So you built the [radio with the PCB][1], but wanted bigger sound from it. This guide is here to help with that. I've designed a new mount and enclosure for a 3.5in car speaker that is fairly inexpensive, and fairly easy to obtain. The solution here isn't perfect, but sounds quite good. The only real downside is that the PCB needs to be mounted on the mount and the potentiometer plugged in before the speaker can be mounted. (you may want to have the LED connected as well beforehand) 
 
 [1]: https://www.zionbrock.com/radio
-[begin]: ./assets/speaker/BigSoundRear.jpg "Assembled Speaker and Mount"
+[begin]: ./assets/BigSoundRear.jpg "Assembled Speaker and Mount"
 
 ---
 
@@ -80,8 +80,8 @@ We'll start by installing the heat-set insert nuts
 2. Install the heat-set nuts into the speaker cup as shown.<br>![alt text][nut2]
 
 
-[nut1]: ./assets/speaker/NutBase.jpg "Locations for heat inserts in mount base"
-[nut2]: ./assets/speaker/NutCup.jpg "Locations for heat inserts in speaker cup"
+[nut1]: ./assets/NutBase.jpg "Locations for heat inserts in mount base"
+[nut2]: ./assets/NutCup.jpg "Locations for heat inserts in speaker cup"
 
 ### Speaker Preparation
 
@@ -96,12 +96,12 @@ Next we need to add wire leads to the speaker
 5. Insert the positive lead into pin 2 of the connector housing. *(Note: polarity is not strictly important here as we only have one speaker)*<br>![alt text][wir5]
 6. Insert the negative lead into pin 1 of the connector housing.<br>![alt text][wir6]
 
-[wir1]: ./assets/speaker/WiringParts.jpg "Speaker wiring parts"
-[wir2]: ./assets/speaker/CutWire.jpg "Cut and stripped wire leads"
-[wir3]: ./assets/speaker/TinWire.jpg "Tinned leads"
-[wir4]: ./assets/speaker/SolderedWire.jpg "Wires soldered to speaker"
-[wir5]: ./assets/speaker/InsertPos.jpg "Positive lead installed in connector"
-[wir6]: ./assets/speaker/InsertNeg.jpg "Both leads installed in connector"
+[wir1]: ./assets/WiringParts.jpg "Speaker wiring parts"
+[wir2]: ./assets/CutWire.jpg "Cut and stripped wire leads"
+[wir3]: ./assets/TinWire.jpg "Tinned leads"
+[wir4]: ./assets/SolderedWire.jpg "Wires soldered to speaker"
+[wir5]: ./assets/InsertPos.jpg "Positive lead installed in connector"
+[wir6]: ./assets/InsertNeg.jpg "Both leads installed in connector"
 
 
 ### Speaker Enclosure
@@ -113,9 +113,9 @@ Next we will assemble the speaker enclosure. The optional step of sealing around
 3. Install the two M3x8 BHCS screws to attach the face and secure the speaker.<br>![alt text][cup2]
 4. *(Optional)* Flip the assembly over and apply a bead of sealant (epoxy/silicone/hot glue) around the perimeter where the cup and face ring meet.<br>![alt text][cup3]
 
-[cup1]: ./assets/speaker/CupFilled.jpg "Speaker placed in the enclosure cup"
-[cup2]: ./assets/speaker/CupScrewed.jpg "Front face installed and secured with screws"
-[cup3]: ./assets/speaker/CupGlued.jpg "Detail of seal around perimeter"
+[cup1]: ./assets/CupFilled.jpg "Speaker placed in the enclosure cup"
+[cup2]: ./assets/CupScrewed.jpg "Front face installed and secured with screws"
+[cup3]: ./assets/CupGlued.jpg "Detail of seal around perimeter"
 
 ### Final Assembly
 Now we're ready to bring all the parts together.
@@ -124,10 +124,10 @@ Now we're ready to bring all the parts together.
 3. Mount the speaker assembly onto the base using the two M3x10 SHCS screws from the base into the speaker assembly. Note there is a bit of a keying emboss on the top of the base "tower" and the bottom of the speaker mounting tab to help align things. ![alt text][mnt3]
 4. Plug the speaker into either of the speaker outputs of the PCB![alt text][mnt4]
 
-[mnt1]: ./assets/speaker/MountPCB.jpg "Radio PCB installed on base"
-[mnt2]: ./assets/speaker/MountPot.jpg "PCB with potentiometer installed"
-[mnt3]: ./assets/speaker/MountSpk.jpg "Assembly with speaker mounted"
-[mnt4]: ./assets/speaker/FinalAssembly.jpg "assembled speaker mount"
+[mnt1]: ./assets/MountPCB.jpg "Radio PCB installed on base"
+[mnt2]: ./assets/MountPot.jpg "PCB with potentiometer installed"
+[mnt3]: ./assets/MountSpk.jpg "Assembly with speaker mounted"
+[mnt4]: ./assets/FinalAssembly.jpg "assembled speaker mount"
 
 And that's it, at this point the assembly can be installed into the radio using the two remaining M3x6 SHCS screws. 
 
@@ -135,4 +135,4 @@ Enjoy the fuller and louder sound!
 
 ![alt text][fin]
 
-[fin]: ./assets/speaker/Installed.jpg "Assembly installed inside radio"
+[fin]: ./assets/Installed.jpg "Assembly installed inside radio"

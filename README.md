@@ -6,7 +6,7 @@
 
 - ***NEW:*** [26.0.2 firmware](https://github.com/mloit/zbvr-firmware) (Latest release available on the [Releases page](https://github.com/mloit/zbvr-firmware/releases/latest))
 
-- ***New:*** [Big Speaker Option](./docs/Big%20Speaker%20Assembly%20Guide.md)
+- ***New:*** [Big Speaker Option](./docs/Big%20Speaker%20Assembly%20Guide)
 
 - ***New*** BOM's for PCB upgrade and battery module (see below)
 
@@ -20,7 +20,7 @@ Want to support my efforts? Feel free to [Buy me a Coffee][support]
 ## Docs
 - [PCB Assembly Guide](./docs/PCB%20Assembly%20Guide.md)
 
-- [Wiring Harness Assembly Guide](./docs/Wiring%20Harness%20Assembly%20Guide.md)
+- [Wiring Harness Assembly Guide](./docs/Wiring%20Harness%20Assembly%20Guide)
 
 
 ## Errata
