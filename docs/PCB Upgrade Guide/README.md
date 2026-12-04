@@ -65,7 +65,7 @@ All items below (except the RP2040-Zero) can be purchased via this [list at Digi
 - Tweezers
 - Digital Volt Meter
 
-[2]: https://www.digikey.com/en/mylists/list/7UZQIHX73I
+[2]: https://www.digikey.com/en/mylists/list/QIRFQ48IGT
 
 ---
 
