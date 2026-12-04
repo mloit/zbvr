@@ -4,29 +4,33 @@
 
 ## Announcements 
 
-- ***NEW:*** [26.0.2 firmware](https://github.com/mloit/zbvr-firmware) (Latest release available on the [Releases page](https://github.com/mloit/zbvr-firmware/releases/latest))
-
-- ***New:*** [Big Speaker Option](./docs/Big%20Speaker%20Assembly%20Guide)
-
+- ***New:*** [26.0.2 firmware](https://github.com/mloit/zbvr-firmware) (Latest release available on the [Releases page](https://github.com/mloit/zbvr-firmware/releases/latest))
+- ***Updated:*** [Standard PCB Assembly Guide](/docs/Standard%20PCB%20Assembly%20Guide)
+- ***New:*** [Full PCB Assembly Guide](/docs/Full%20PCB%20Assembly%20Guide)
+- ***New:*** [PCB Upgrade Guide](/docs/PCB%20Upgrade%20Guide)
 - ***New*** BOM's for PCB upgrade and battery module (see below)
-
 - ***Coming Soon:*** Battery module PCB and assembly guides
 
 ---
 
 Want to support my efforts? Feel free to [Buy me a Coffee][support]
+
 ---
 
 ## Docs
-- [PCB Assembly Guide](./docs/PCB%20Assembly%20Guide.md)
 
-- [Wiring Harness Assembly Guide](./docs/Wiring%20Harness%20Assembly%20Guide)
-
+- [Standard PCB Assembly Guide](/docs/Standard%20PCB%20Assembly%20Guide) - For building a new PCB with the original configuration
+- [Full PCB Assembly Guide](/docs/Full%20PCB%20Assembly%20Guide) - For building a new PCB to support External DC power or battery
+- [PCB Upgrade Guide](/docs/PCB%20Upgrade%20Guide) - For upgrading a "standard" PCB to a "full" PCB
+- [Wiring Harness Assembly Guide](/docs/Wiring%20Harness%20Assembly%20Guide) - Wiring harnesses for the vintage radio controls
+- [Big Speaker Option](/docs/Big%20Speaker%20Assembly%20Guide) - Upgrade the speaker to a larger one for fuller sound
 
 ## Errata
-A number of boards have been exhibiting a problem when turning on the radio via the potentiometer, the connection to Thonny (or other serial terminal) is lost. This appears to be due to a dip in voltage as a result of the inrush current to charg up the amplifier circuit. To address this I recommend soldering a 100uF electrolytic (Digikey: 1189-2195-ND, or similar) between the 5V and Gnd pins of the GPIO connector (J10) located between the RP-Zero and the DFPlayer.
+A number of (standard configuration) boards have been exhibiting a problem when turning on the radio via the potentiometer, the connection to Thonny (or other serial terminal) is lost. This appears to be due to a dip in voltage as a result of the inrush current to charge up the DFPlayer and amplifier circuit. To address thus I recommend soldering a 100uF electrolytic (Digikey: 1189-2195-ND, or similar) between the 5V and Gnd pins of the GPIO connector (J10) located between the RP-Zero and the DFPlayer. Note that this correction is only required for boards using the "standard" configuration.
 
-Picture illustrating the capacitor installed in the correct location. (raised so pin locations can be seeen, but should be soldered as close to PCB as possible) Note that teh negative side of the cap (side with the white stripe) goes to `GND` on the PCB, and teh other going to `5V`.<br>
+Please see the [Errata Guide](/docs/zbvr-pwb-v1-errata) for details on the correction.
+
+Picture illustrating the capacitor installed in the correct location. (raised so pin locations can be seen, but should be soldered as close to PCB as possible) 
 ![alt text][errata]
 
 ---
