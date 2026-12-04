@@ -9,7 +9,7 @@ This guide is intended for beginners, but is not a tutorial on how to solder. Th
 Note that this guide will produce a board that is populated to be essentially equivalent to what Zion featured in his original videos with the breadboard. There are positions for more components on the board for various build options, mainly support for a battery pack, which will be released in the near future. If you will want to go with the battery option, it will be made as an upgrade path for the current board, so there is no harm in building this configuration first.
 
 [1]: /assets/zbvr-pwb-v1-a-sch.pdf
-[begin]: /docs/assets/pcb-blanks.jpg "blank radio PCB boards"
+[begin]: /docs/assets/pwb-blanks.jpg "blank radio PCB boards"
 
 ---
 

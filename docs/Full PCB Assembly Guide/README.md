@@ -9,7 +9,7 @@ This guide is intended for beginners, but is not a tutorial on how to solder. Th
 Note that this guide will produce a board that is populated to be essentially equivalent to what Zion featured in his original videos with the breadboard, with some additional chages. This version incliudes components needed to support an exteranl power supply and/or the internal [battery pack module](/docs/Battery%20Module%20Assembly%20Guide) If you are building the configuration featured in Zion's original videos, without battery support, you want to follow the [Standard PCB Guide](/docs/Standard%20PCB%20Assembly%20Guide)
 
 [1]: /assets/zbvr-pwb-v1-a-sch.pdf
-[begin]: /docs/assets/pcb-blanks.jpg "blank radio PCB boards"
+[begin]: /docs/assets/pwb-blanks.jpg "blank radio PCB boards"
 
 ---
 
