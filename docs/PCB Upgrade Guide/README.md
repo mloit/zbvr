@@ -183,7 +183,7 @@ Next in line is the our last connector, the 3 pin JST VH Connector for the batte
 
 1. JST-VH3: J8 <br>![alt text][Con-VH3]
 
-The installed connector should like this
+The installed connector should look like this
 
 ![alt text][Con-VH]
 

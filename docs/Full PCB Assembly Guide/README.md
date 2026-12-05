@@ -259,7 +259,7 @@ The next step up in component height are the speaker connectors. In this case th
 
 1. JST-PH2: J4, J5 <br>![alt text][Con-PH2]
 
-The installed connectors should like this
+The installed connectors should look like this
 
 ![alt text][Con-PH]
 
@@ -275,7 +275,7 @@ The next step up in component height are the front panel control connectors. In 
 2. JST-XH3: J1 <br>![alt text][Con-XH3]
 3. JST-XH5: J2 <br>![alt text][Con-XH5]
 
-The installed connectors should like this
+The installed connectors should look like this
 
 ![alt text][Con-XH]
 
@@ -359,7 +359,7 @@ Next in line is the our last connector, the 3 pin JST VH Connector for the batte
 
 1. JST-VH3: J8 <br>![alt text][Con-VH3]
 
-The installed connector should like this
+The installed connector should look like this
 
 ![alt text][Con-VH]
 

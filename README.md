@@ -8,8 +8,8 @@
 - ***Updated:*** [Standard PCB Assembly Guide](/docs/Standard%20PCB%20Assembly%20Guide)
 - ***New:*** [Full PCB Assembly Guide](/docs/Full%20PCB%20Assembly%20Guide)
 - ***New:*** [PCB Upgrade Guide](/docs/PCB%20Upgrade%20Guide)
+- ***New:*** [Battery Module Guide](/docs/Battery%20Module%20Assembly%20Guide)
 - ***New*** BOM's for PCB upgrade and battery module (see below)
-- ***Coming Soon:*** Battery module PCB and assembly guides
 
 ---
 
