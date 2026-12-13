@@ -4,7 +4,7 @@
 
 ## Announcements 
 
-- ***New:*** [26.0.2 firmware](https://github.com/mloit/zbvr-firmware) (Latest release available on the [Releases page](https://github.com/mloit/zbvr-firmware/releases/latest))
+- ***New:*** [26.0.3 firmware](https://github.com/mloit/zbvr-firmware) (Latest release available on the [Releases page](https://github.com/mloit/zbvr-firmware/releases/latest))
 - ***Updated:*** [Standard PCB Assembly Guide](/docs/Standard%20PCB%20Assembly%20Guide)
 - ***New:*** [Full PCB Assembly Guide](/docs/Full%20PCB%20Assembly%20Guide)
 - ***New:*** [PCB Upgrade Guide](/docs/PCB%20Upgrade%20Guide)
