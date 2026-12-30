@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://www.zionbrock.com/radio"><img src="https://img.shields.io/badge/The%20Vintage%20Radio-zionbrock.com%2Fradio-B5713E" alt="The Vintage Radio"></a>
+  <a href="https://www.kicad.org/"><img src="https://img.shields.io/badge/tools-KiCad-314CB0?logo=kicad&logoColor=white" alt="Tools: KiCad"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY_NC_SA-ED592F?logo=creativecommons&logoColor=white" alt="License: CC BY NC SA"></a>
+</p>
+
 # Vintage AM Radio Inspired Offline MP3 Player PCB
 
 ***Complete PCB design files and documentation coming soon!***
@@ -197,6 +203,6 @@ Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
 [pc4]: https://www.amazon.com/dp/B0B1JJZ363?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 [chg]: https://www.amazon.com/Bloepum-Charging-Management-Lithium-Battery/dp/B0FB8K6PVR
 [prot]: https://www.amazon.com/dp/B0DDY32WF4?ref=ppx_yo2ov_dt_b_fed_asin_title
-[support-logo]: https://img.shields.io/badge/buy_me_a_coffee-canadianavenger-brown?logo=buymeacoffee&logoColor=white
+[support-logo]: https://img.shields.io/badge/buy_me_a_coffee-Canadian_Avenger-FFDD00?logo=buymeacoffee&logoColor=white
 [support]: https://buymeacoffee.com/canadianavenger
 [errata]: ./assets/errata-cap.png "Errata capacitor soldered on PCB"
