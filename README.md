@@ -13,7 +13,7 @@
 
 ---
 
-Want to support my efforts? Feel free to [Buy me a Coffee][support]
+Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
 
 ---
 
@@ -163,7 +163,9 @@ This BOM contains just the DigiKey parts requred for the Battery Module and the 
 
 ---
 
-Want to support my efforts? Feel free to [Buy me a Coffee][support]
+Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
+
+---
 
 [![alt text][cc-by-nc-sa]](./LICENSE.txt)
 
@@ -195,5 +197,6 @@ Want to support my efforts? Feel free to [Buy me a Coffee][support]
 [pc4]: https://www.amazon.com/dp/B0B1JJZ363?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 [chg]: https://www.amazon.com/Bloepum-Charging-Management-Lithium-Battery/dp/B0FB8K6PVR
 [prot]: https://www.amazon.com/dp/B0DDY32WF4?ref=ppx_yo2ov_dt_b_fed_asin_title
+[support-logo]: https://img.shields.io/badge/buy_me_a_coffee-canadianavenger-brown?logo=buymeacoffee&logoColor=white
 [support]: https://buymeacoffee.com/canadianavenger
 [errata]: ./assets/errata-cap.png "Errata capacitor soldered on PCB"
