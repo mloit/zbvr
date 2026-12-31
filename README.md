@@ -6,16 +6,17 @@
 
 # Vintage AM Radio Inspired Offline MP3 Player PCB
 
-***Complete PCB design files and documentation coming soon!***
 
 ## Announcements 
 
-- ***New:*** [Firmware](https://github.com/mloit/zbvr-firmware) [![Latest Firmware Release][latest-badge]][latest-firmware]
+- ***New:*** Full KiCad project design files
+- ***New:*** Release generated with the gerber outputs for production for both PCB's [![Latest Production Release][hardware-badge]][hardware-latest]
+- ***New:*** [Firmware](https://github.com/mloit/zbvr-firmware) [![Latest Firmware Release][firmware-badge]][firmware-latest]
 - ***Updated:*** [Standard PCB Assembly Guide](/docs/Standard%20PCB%20Assembly%20Guide)
 - ***New:*** [Full PCB Assembly Guide](/docs/Full%20PCB%20Assembly%20Guide)
 - ***New:*** [PCB Upgrade Guide](/docs/PCB%20Upgrade%20Guide)
 - ***New:*** [Battery Module Guide](/docs/Battery%20Module%20Assembly%20Guide)
-- ***New*** BOM's for PCB upgrade and battery module (see below)
+- ***New:*** BOM's for PCB upgrade and battery module (see below)
 
 ---
 
@@ -206,5 +207,7 @@ Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
 [support-logo]: https://img.shields.io/badge/buy_me_a_coffee-Mark_Loit-FFDD00?logo=buymeacoffee&logoColor=white
 [support]: https://buymeacoffee.com/canadianavenger
 [errata]: ./assets/errata-cap.png "Errata capacitor soldered on PCB"
-[latest-badge]: https://img.shields.io/github/v/release/mloit/zbvr-firmware?label=latest%20release&color=green
-[latest-firmware]: https://github.com/mloit/zbvr-firmware/releases/latest
+[firmware-badge]: https://img.shields.io/github/v/release/mloit/zbvr-firmware?label=latest%20release&color=green
+[firmware-latest]: https://github.com/mloit/zbvr-firmware/releases/latest
+[hardware-badge]: https://img.shields.io/github/v/release/mloit/zbvr?label=latest%20release&color=green
+[hardware-latest]: https://github.com/mloit/zbvr/releases/latest
