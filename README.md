@@ -8,7 +8,7 @@
 
 `Offline | Mono | Lo-Fi`
 
-This the official repositoory for the  PCB version of the Vintage Radio. Despite the name the "radio" does not receive live radio signals. It is a self-contained offline music player. You load albums or tracks onto a microSD card, insert it into the board, and control playback using the single knob and button interface.
+This the official repository for the  PCB version of the Vintage Radio. Despite the name the "radio" does not receive live radio signals. It is a self-contained offline music player. You load albums or tracks onto a microSD card, insert it into the board, and control playback using the single knob and button interface.
 
 The audio is mono and intentionally low-fi to resemble the character of old AM broadcasts.
 
@@ -39,7 +39,7 @@ The audio is mono and intentionally low-fi to resemble the character of old AM b
 
 ### Errata
 
-- Please see the [Errata Guide](/docs/zbvr-pwb-v1-errata) for details on the correction.
+- Please see the [Errata Guide](/docs/zbvr-pwb-v1-errata) for details on the recommended correction.
 
 ---
 
