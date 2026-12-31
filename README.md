@@ -29,12 +29,6 @@ The audio is mono and intentionally low-fi to resemble the character of old AM b
 - ***New:*** [Battery Module Guide](/docs/Battery%20Module%20Assembly%20Guide)
 - ***New:*** BOM's for PCB upgrade and battery module (see below)
 
----
-
-Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
-
----
-
 ## Docs
 
 - [Standard PCB Assembly Guide](/docs/Standard%20PCB%20Assembly%20Guide) - For building a new PCB with the original configuration
@@ -43,15 +37,16 @@ Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
 - [Wiring Harness Assembly Guide](/docs/Wiring%20Harness%20Assembly%20Guide) - Wiring harnesses for the vintage radio controls
 - [Big Speaker Option](/docs/Big%20Speaker%20Assembly%20Guide) - Upgrade the speaker to a larger one for fuller sound
 
-## Errata
-A number of (standard configuration) boards have been exhibiting a problem when turning on the radio via the potentiometer, the connection to Thonny (or other serial terminal) is lost. This appears to be due to a dip in voltage as a result of the inrush current to charge up the DFPlayer and amplifier circuit. To address thus I recommend soldering a 100uF electrolytic (Digikey: 1189-2195-ND, or similar) between the 5V and Gnd pins of the GPIO connector (J10) located between the RP-Zero and the DFPlayer. Note that this correction is only required for boards using the "standard" configuration.
+### Errata
 
-Please see the [Errata Guide](/docs/zbvr-pwb-v1-errata) for details on the correction.
-
-Picture illustrating the capacitor installed in the correct location. (raised so pin locations can be seen, but should be soldered as close to PCB as possible) 
-![alt text][errata]
+- Please see the [Errata Guide](/docs/zbvr-pwb-v1-errata) for details on the correction.
 
 ---
+
+Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
+
+---
+
 ## The PCB
 ![alt text][pcb]
 
