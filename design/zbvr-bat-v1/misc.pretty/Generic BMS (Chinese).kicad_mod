@@ -1,0 +1,159 @@
+(footprint "Generic BMS (Chinese)"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "80ad6b26-d6ca-40c0-988c-ecaa57a379b7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Generic BMS (Chinese)"
+		(at 0 2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "40ba6058-fe04-4dcd-b2e1-fe430176d12d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -20.45 3.95 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c15c766-a732-4262-890a-ec1a31ea53f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -20.45 3.95 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6c87ea9c-e475-4d45-a5d1-8484985966d4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -20.5 4.05)
+		(end 20.5 -4.05)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "dfab777e-b8c3-4671-a19d-1f45dc117677")
+	)
+	(fp_rect
+		(start -20.5 -4.05)
+		(end 20.5 4.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "64f6b504-278d-4648-a6d4-86cbba23f0eb")
+	)
+	(fp_rect
+		(start -20.45 3.95)
+		(end 20.45 -3.95)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3134c3a3-bf51-43cc-9dce-b1f4a6591822")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "d5de04e1-3f0f-4711-9ec5-c6d3884e5a77")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -12.65 -2.15)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "74bf4bd5-3088-4826-a97c-df3057c6ef93")
+	)
+	(pad "2" thru_hole circle
+		(at -12.65 2.15)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "eafcab29-e954-404c-af59-f47dd56301bc")
+	)
+	(pad "3" thru_hole circle
+		(at 17.7 1.95)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "b981b183-24f5-4714-b842-a8596f1a5009")
+	)
+	(pad "4" thru_hole circle
+		(at -18.45 0)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "5ebebee5-b9a1-4c01-b53b-428d7f4030de")
+	)
+	(pad "5" thru_hole circle
+		(at 17.7 -1.95)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.102)
+		(uuid "4e162dbb-7e52-4821-951f-61732d02a94d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/misc.pretty/BMS_Generic.step"
+		(offset
+			(xyz 0 0 1)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
