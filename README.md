@@ -10,7 +10,7 @@
 
 ## Announcements 
 
-- ***New:*** [26.0.3 firmware](https://github.com/mloit/zbvr-firmware) (Latest release available on the [Releases page](https://github.com/mloit/zbvr-firmware/releases/latest))
+- ***New:*** [Firmware](https://github.com/mloit/zbvr-firmware) [![Latest Firmware Release][latest-badge]][latest-firmware]
 - ***Updated:*** [Standard PCB Assembly Guide](/docs/Standard%20PCB%20Assembly%20Guide)
 - ***New:*** [Full PCB Assembly Guide](/docs/Full%20PCB%20Assembly%20Guide)
 - ***New:*** [PCB Upgrade Guide](/docs/PCB%20Upgrade%20Guide)
@@ -203,6 +203,8 @@ Want to support my efforts? [![Buy me a Coffee][support-logo]][support]
 [pc4]: https://www.amazon.com/dp/B0B1JJZ363?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 [chg]: https://www.amazon.com/Bloepum-Charging-Management-Lithium-Battery/dp/B0FB8K6PVR
 [prot]: https://www.amazon.com/dp/B0DDY32WF4?ref=ppx_yo2ov_dt_b_fed_asin_title
-[support-logo]: https://img.shields.io/badge/buy_me_a_coffee-Canadian_Avenger-FFDD00?logo=buymeacoffee&logoColor=white
+[support-logo]: https://img.shields.io/badge/buy_me_a_coffee-Mark_Loit-FFDD00?logo=buymeacoffee&logoColor=white
 [support]: https://buymeacoffee.com/canadianavenger
 [errata]: ./assets/errata-cap.png "Errata capacitor soldered on PCB"
+[latest-badge]: https://img.shields.io/github/v/release/mloit/zbvr-firmware?label=latest%20release&color=green
+[latest-firmware]: https://github.com/mloit/zbvr-firmware/releases/latest
