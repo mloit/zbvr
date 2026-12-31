@@ -10,7 +10,7 @@
 ## Announcements 
 
 - ***New:*** Full KiCad project design files
-- ***New:*** Release generated with the gerber outputs for production for both PCB's [![Latest Production Release][hardware-badge]][hardware-latest]
+- ***New:*** Production outputs for both PCB's [![Latest Production Release][hardware-badge]][hardware-latest]
 - ***New:*** [Firmware](https://github.com/mloit/zbvr-firmware) [![Latest Firmware Release][firmware-badge]][firmware-latest]
 - ***Updated:*** [Standard PCB Assembly Guide](/docs/Standard%20PCB%20Assembly%20Guide)
 - ***New:*** [Full PCB Assembly Guide](/docs/Full%20PCB%20Assembly%20Guide)
