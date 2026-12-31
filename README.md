@@ -12,9 +12,13 @@ This the official repositoory for the  PCB version of the Vintage Radio. Despite
 
 The audio is mono and intentionally low-fi to resemble the character of old AM broadcasts.
 
-## Announcements 
+---
 
-If you choose to produce boards with a manufacturer other than PCBWay, via my [Main PCB Board][pwb-pcbway] and [Battery PCB Board][bat-pcbway] community projest links, please consider supporting me through my [Buy me a Coffee][support] support page
+**If you choose to produce boards with a manufacturer instead of via my [Main PCB Board][pwb-pcbway] and [Battery PCB Board][bat-pcbway] community project links at PCBWay, please consider supporting me through my [Buy me a Coffee][support] support page.**
+
+---
+
+## Announcements 
 
 - ***New:*** Full KiCad project design files
 - ***New:*** Production outputs for both PCB's [![Latest Production Release][hardware-badge]][hardware-latest]
