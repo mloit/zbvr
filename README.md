@@ -6,8 +6,15 @@
 
 # Vintage AM Radio Inspired Offline MP3 Player PCB
 
+`Offline | Mono | Lo-Fi`
+
+This the official repositoory for the  PCB version of the Vintage Radio. Despite the name the "radio" does not receive live radio signals. It is a self-contained offline music player. You load albums or tracks onto a microSD card, insert it into the board, and control playback using the single knob and button interface.
+
+The audio is mono and intentionally low-fi to resemble the character of old AM broadcasts.
 
 ## Announcements 
+
+If you choose to produce boards with a manufacturer other than PCBWay, via my [Main PCB Board][pwb-pcbway] and [Battery PCB Board][bat-pcbway] community projest links, please consider supporting me through my [Buy me a Coffee][support] support page
 
 - ***New:*** Full KiCad project design files
 - ***New:*** Production outputs for both PCB's [![Latest Production Release][hardware-badge]][hardware-latest]
