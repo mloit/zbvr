@@ -2,6 +2,7 @@
   <a href="https://www.zionbrock.com/radio"><img src="https://img.shields.io/badge/The%20Vintage%20Radio-zionbrock.com%2Fradio-B5713E" alt="The Vintage Radio"></a>
   <a href="https://www.kicad.org/"><img src="https://img.shields.io/badge/tools-KiCad-314CB0?logo=kicad&logoColor=white" alt="Tools: KiCad"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC_BY_NC_SA-ED592F?logo=creativecommons&logoColor=white" alt="License: CC BY NC SA"></a>
+  <a href="https://github.com/mloit/zbvr/releases/latest"><img src="https://img.shields.io/github/v/release/mloit/zbvr?label=latest%20release&color=green" alt="Latest Release"></a>
 </p>
 
 # Vintage AM Radio Inspired Offline MP3 Player PCB
